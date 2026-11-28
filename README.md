@@ -14,8 +14,8 @@ Every rig is checked again on your device before it is used. A rig only changes 
 
 ## Share your rig
 
-1. In Skyreach, set up your equipment and open Rig library, Share my rig.
-2. Choose Submit to the community list. A filled-in issue opens here. Read it, then press Submit.
+1. In Skyreach, set up your equipment, open Rig library and choose Share my rig to save it.
+2. Open your rig in the library and choose Send to the community library. A filled-in issue opens here. Read it, then press Submit.
 3. A maintainer reviews it and adds it to `rigs/`.
 
 Or open a pull request that adds one file to `rigs/` (or `devices/` for an add-on).
